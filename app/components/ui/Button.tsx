@@ -21,7 +21,8 @@ export default function Button({
     return (
       <a
         href={href}
-        className={`${base} ${styles[variant]} ${className} {...props}`}
+        className={`${base} ${styles[variant]} ${className}`}
+        {...props}
       >
         {label}
       </a>
