@@ -33,74 +33,77 @@ export default function About() {
         About me
       </h2>
 
-      <div className="flex flex-col gap-5">
-        {/* Top Location & Time Bar */}
-        <div className="bg-accent rounded-full px-6 py-3 md:py-5 md:px-7 lg:py-6 lg:px-8 flex justify-between items-center text-white text-sm font-medium shadow-sm">
-          <div className="flex items-center gap-2">
-            {/* Simple Inline Location Pin SVG */}
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
-            <span>Adana, Turkey</span>
-          </div>
-          <span>{time}</span>
-        </div>
-
-        {/* Main Profile Card */}
-        <div className="bg-white rounded-4xl p-6 md:p-12 flex flex-col items-center text-center shadow-sm">
-          {/* Profile Image Container */}
-          <div className="relative w-48 h-48 md:w-56 md:h-56 mb-6 overflow-hidden">
-            <Image
-              src="/images/profile-image.png"
-              alt="Tahaberk Soysal"
-              fill
-              priority
-              sizes="(max-width: 768px) 192px, 224px"
-              className="object-cover grayscale"
-            />
+      <div className="flex flex-col lg:flex-row gap-5 lg:items-start">
+        {/* Sidebar: Location/Time Bar + Profile Card */}
+        <div className="flex flex-col gap-5 lg:w-[360px] xl:w-[400px] lg:flex-shrink-0 lg:sticky lg:top-28 lg:self-start">
+          {/* Top Location & Time Bar */}
+          <div className="bg-accent rounded-full px-6 py-3 md:py-5 md:px-7 lg:py-6 lg:px-8 flex justify-between items-center text-white text-sm font-medium shadow-sm">
+            <div className="flex items-center gap-2">
+              {/* Simple Inline Location Pin SVG */}
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Adana, Turkey</span>
+            </div>
+            <span>{time}</span>
           </div>
 
-          {/* Status Badge */}
-          <div className="flex items-center gap-2 mb-4">
-            <span className="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse" />
-            <span className="text-xs font-extrabold tracking-widest  text-text-primary">
-              Open to work
-            </span>
-          </div>
+          {/* Main Profile Card */}
+          <div className="bg-white rounded-4xl p-6 md:p-12 lg:p-8 flex flex-col items-center text-center shadow-sm">
+            {/* Profile Image Container */}
+            <div className="relative w-48 h-48 md:w-56 md:h-56 lg:w-44 lg:h-44 mb-6 overflow-hidden">
+              <Image
+                src="/images/profile-image.png"
+                alt="Tahaberk Soysal"
+                fill
+                priority
+                sizes="(max-width: 768px) 192px, 224px"
+                className="object-cover grayscale"
+              />
+            </div>
 
-          {/* Name and Title */}
-          <h1 className="font-satoshi text-3xl md:text-5xl font-bold tracking-tight text-text-primary mb-2">
-            Tahaberk SOYSAL
-          </h1>
-          <p className="font-satoshi text-2xl md:text-4xl text-text-primary mb-8 font-medium">
-            Front-end Developer
-          </p>
+            {/* Status Badge */}
+            <div className="flex items-center gap-2 mb-4">
+              <span className="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse" />
+              <span className="text-xs font-extrabold tracking-widest  text-text-primary">
+                Open to work
+              </span>
+            </div>
 
-          {/* Action Buttons */}
-          <div className="flex sm:flex-row gap-2 w-full sm:w-auto justify-center">
-            <Button
-              variant="primary"
-              label="Download CV"
-              href="/01_tahaberk-resume.pdf"
-              download={"tahaberk-resume.pdf"}
-            />
-            <Button variant="secondary" label="Contact me" href="#contact" />
+            {/* Name and Title */}
+            <h1 className="font-satoshi text-3xl md:text-5xl lg:text-3xl font-bold tracking-tight text-text-primary mb-2">
+              Tahaberk SOYSAL
+            </h1>
+            <p className="font-satoshi text-2xl md:text-4xl lg:text-2xl text-text-primary mb-8 font-medium">
+              Front-end Developer
+            </p>
+
+            {/* Action Buttons */}
+            <div className="flex lg:flex-col items-center justify-center gap-2 w-full sm:w-auto lg:w-full">
+              <Button
+                variant="primary"
+                label="Download CV"
+                href="/01_tahaberk-resume.pdf"
+                download={"tahaberk-resume.pdf"}
+              />
+              <Button variant="secondary" label="Contact me" href="#contact" />
+            </div>
           </div>
         </div>
 
         {/* Bio / Description Card */}
-        <div className="bg-white rounded-4xl p-6  md:p-10 flex flex-col gap-6 text-base md:text-lg leading-relaxed text-text-primary shadow-sm">
+        <div className="bg-white rounded-4xl p-6 md:p-10 flex flex-col gap-6 text-base md:text-lg leading-relaxed text-text-primary shadow-sm lg:flex-1 lg:min-w-0">
           <p>
             I'm a front-end developer based in Turkey, focused on building
             products that solve real problems — not just writing code that
