@@ -2,7 +2,7 @@ import ContactLinkCard from "./ui/ContactLinkCard";
 
 export default function Contact() {
   return (
-    <section id="contact" className="my-8">
+    <section id="contact" className="my-16 md:my-24 lg:my-32">
       <h2 className="font-satoshi text-accent text-section-title md:text-section-title-md lg:text-section-title-lg tracking-tight font-bold mb-10">
         Get in touch
       </h2>

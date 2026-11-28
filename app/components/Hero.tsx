@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <div className="flex flex-col items-center lg:flex-row lg:gap-6 relative my-12 md:my-24">
+    <div className="flex flex-col items-center lg:flex-row lg:gap-6 relative my-16 md:my-24 lg:my-32">
       <div className="lg:max-w-[70%]">
         {/* Open to Work */}
         <div className="flex justify-center items-center lg:justify-start gap-2 mb-8 xl:absolute xl:-left-52 xl:top-62 xl:-rotate-90">
