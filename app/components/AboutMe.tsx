@@ -35,7 +35,7 @@ export default function About() {
 
       <div className="flex flex-col lg:flex-row gap-5 lg:items-start">
         {/* Sidebar: Location/Time Bar + Profile Card */}
-        <div className="flex flex-col gap-5 lg:w-[360px] xl:w-[400px] lg:flex-shrink-0 lg:sticky lg:top-28 lg:self-start">
+        <div className="flex flex-col gap-5 lg:w-[400px] xl:w-[440px] lg:flex-shrink-0 lg:sticky lg:top-28 lg:self-start">
           {/* Top Location & Time Bar */}
           <div className="bg-accent rounded-full px-6 py-3 md:py-5 md:px-7 lg:py-6 lg:px-8 flex justify-between items-center text-white text-sm font-medium shadow-sm">
             <div className="flex items-center gap-2">
@@ -54,7 +54,7 @@ export default function About() {
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                 <circle cx="12" cy="10" r="3" />
               </svg>
-              <span>Adana, Turkey</span>
+              <span>Ankara, Turkey</span>
             </div>
             <span>{time}</span>
           </div>
@@ -90,7 +90,7 @@ export default function About() {
             </p>
 
             {/* Action Buttons */}
-            <div className="flex lg:flex-col items-center justify-center gap-2 w-full sm:w-auto lg:w-full">
+            <div className="flex items-center justify-center gap-2 w-full sm:w-auto">
               <Button
                 variant="primary"
                 label="Download CV"
