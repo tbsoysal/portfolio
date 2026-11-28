@@ -32,7 +32,7 @@ export default function Button({
   return (
     <button
       onClick={onClick}
-      className={`${base} ${styles[variant]} ${className}`}
+      className={`${base} ${styles[variant]} ${className} cursor-pointer`}
     >
       {label}
     </button>

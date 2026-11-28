@@ -27,7 +27,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="font-satoshi text-text-primary font-semibold text-lg leading-none tracking-tight md:text-xl lg:text-3xl"
+          className="font-satoshi text-text-primary font-semibold text-lg leading-none tracking-tight md:text-xl lg:text-2xl"
         >
           Tahaberk Soysal
         </Link>
@@ -38,7 +38,7 @@ export default function Navbar() {
             <Link
               key={link.label}
               href={link.href}
-              className="text-text-secondary text-[20px] leading-none transition-colors duration-200 hover:text-text-primary"
+              className="text-text-secondary text-xl leading-none transition-colors duration-200 hover:text-text-primary"
             >
               {link.label}
             </Link>

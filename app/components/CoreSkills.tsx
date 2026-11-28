@@ -49,11 +49,11 @@ export default function CoreSkills() {
   ];
   return (
     <section id="skills" className="my-8">
-      <h2 className="font-satoshi text-accent text-2xl md:text-[32px] lg:text-[48px] tracking-tight font-bold mb-10">
+      <h2 className="font-satoshi text-accent text-section-title md:text-section-title-md lg:text-section-title-lg tracking-tight font-bold mb-10">
         Core skills
       </h2>
 
-      <div className="grid grid-cols-4 max-w-3xl mx-auto gap-y-10">
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(110px,1fr))] gap-4 md:gap-5 ">
         {Skills.map((skill, index) => {
           return <SkillCard key={index} {...skill} />;
         })}

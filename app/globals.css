@@ -10,6 +10,32 @@
   --color-accent-dark: #3c3489;
   --color-surface: #f5f4fe;
   --color-text-secondary: #888780;
+
+  /* Display scale: the hero statement and section titles */
+  --text-hero: 2.25rem;
+  --text-hero-md: 3rem;
+  --text-hero-xl: 4.5rem;
+
+  --text-section-title: 1.5rem;
+  --text-section-title-md: 2rem;
+  --text-section-title-lg: 3rem;
+
+  /* Content scale: card titles, body copy, labels, tags */
+  --text-card-title: 1.25rem;
+  --text-card-title-md: 1.5rem;
+  --text-card-title-lg: 1.875rem;
+
+  --text-body: 1rem;
+  --text-body-lg: 1.125rem;
+
+  --text-caption: 0.875rem;
+  --text-caption-lg: 1rem;
+
+  --text-label: 0.875rem;
+  --text-label-md: 1rem;
+  --text-label-lg: 1.125rem;
+
+  --text-meta: 0.75rem;
 }
 
 @layer base {

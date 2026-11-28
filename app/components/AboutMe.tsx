@@ -29,7 +29,7 @@ export default function About() {
 
   return (
     <section id="about" className="my-8">
-      <h2 className="font-satoshi text-accent text-2xl md:text-[32px] lg:text-[48px] tracking-tight font-bold mb-10">
+      <h2 className="font-satoshi text-accent text-section-title md:text-section-title-md lg:text-section-title-lg tracking-tight font-bold mb-10">
         About me
       </h2>
 
@@ -37,7 +37,7 @@ export default function About() {
         {/* Sidebar: Location/Time Bar + Profile Card */}
         <div className="flex flex-col gap-5 lg:w-[400px] xl:w-[440px] lg:flex-shrink-0 lg:sticky lg:top-28 lg:self-start">
           {/* Top Location & Time Bar */}
-          <div className="bg-accent rounded-full px-6 py-3 md:py-5 md:px-7 lg:py-6 lg:px-8 flex justify-between items-center text-white text-sm font-medium shadow-sm">
+          <div className="bg-accent rounded-full px-6 py-3 md:py-5 md:px-7 lg:py-6 lg:px-8 flex justify-between items-center text-white text-label font-medium shadow-sm">
             <div className="flex items-center gap-2">
               {/* Simple Inline Location Pin SVG */}
               <svg
@@ -76,16 +76,16 @@ export default function About() {
             {/* Status Badge */}
             <div className="flex items-center gap-2 mb-4">
               <span className="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse" />
-              <span className="text-xs font-extrabold tracking-widest  text-text-primary">
+              <span className="text-meta font-extrabold tracking-widest  text-text-primary">
                 Open to work
               </span>
             </div>
 
             {/* Name and Title */}
-            <h1 className="font-satoshi text-3xl md:text-5xl lg:text-3xl font-bold tracking-tight text-text-primary mb-2">
+            <h1 className="font-satoshi text-3xl md:text-5xl lg:text-4xl font-bold tracking-tight text-text-primary mb-2">
               Tahaberk SOYSAL
             </h1>
-            <p className="font-satoshi text-2xl md:text-4xl lg:text-2xl text-text-primary mb-8 font-medium">
+            <p className="font-satoshi text-2xl md:text-4xl lg:text-3xl text-text-primary mb-8 font-medium">
               Front-end Developer
             </p>
 
@@ -103,7 +103,7 @@ export default function About() {
         </div>
 
         {/* Bio / Description Card */}
-        <div className="bg-white rounded-4xl p-6 md:p-10 flex flex-col gap-6 text-base md:text-lg leading-relaxed text-text-primary shadow-sm lg:flex-1 lg:min-w-0">
+        <div className="bg-white rounded-4xl p-6 md:p-10 flex flex-col gap-6 text-body md:text-body-lg leading-relaxed text-text-primary shadow-sm lg:flex-1 lg:min-w-0">
           <p>
             I'm a front-end developer based in Turkey, focused on building
             products that solve real problems — not just writing code that

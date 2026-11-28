@@ -32,10 +32,10 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               />
             </div>
           )}
-          <h3 className="text-xl font-bold text-accent mb-2 lg:text-3xl">
+          <h3 className="text-card-title md:text-card-title-md lg:text-card-title-lg font-bold text-accent mb-2">
             {project.title}
           </h3>
-          <p className="text-text-primary text-base mb-4 lg:text-lg">
+          <p className="text-text-primary text-body mb-4 lg:text-body-lg">
             {project.description}
           </p>
 
@@ -44,7 +44,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             {project.techstack.map((tech) => (
               <span
                 key={tech}
-                className="px-2.5 py-0.5 text-xs border-2 border-accent text-accent-dark rounded-full font-medium"
+                className="px-2.5 py-0.5 text-meta border-2 border-accent text-accent-dark rounded-full font-medium"
               >
                 {tech}
               </span>
@@ -82,7 +82,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                   {/* Trigger Button */}
                   <button
                     onClick={() => toggleAccordion(index)}
-                    className="w-full flex justify-between items-center text-left font-semibold transition-colors text-base lg:text-lg hover:bg-accent hover:text-white cursor-pointer py-3 lg:p-3"
+                    className="w-full flex justify-between items-center text-left font-semibold transition-colors text-body lg:text-body-lg hover:bg-accent hover:text-white cursor-pointer py-3 lg:p-3"
                     type="button"
                   >
                     <span className="block pr-2">{qa.question}</span>
@@ -101,7 +101,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                       isOpen ? "max-h-full" : "max-h-0"
                     }`}
                   >
-                    <div className="pb-3 text-sm lg:text-base font-medium leading-6 text-text-secondary">
+                    <div className="pb-3 text-caption lg:text-caption-lg font-medium leading-6 text-text-secondary">
                       {qa.answer}
                     </div>
                   </div>
